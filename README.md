@@ -101,3 +101,21 @@ Converters:
 
 0. MatConvNet: [url](http://www.vlfeat.org/matconvnet/pretrained/#imagenet-ilsvrc-classification)
 0. TensorFlow: [url](https://github.com/ry/tensorflow-resnet)
+
+### Panorama sample video generation (for vectorization experiments)
+
+If you need quick local panorama-like clips without external downloads, you can generate two synthetic equirectangular Y4M videos (each 180 seconds by default):
+
+```bash
+python scripts/generate_panorama_y4m.py
+```
+
+Outputs:
+- `generated_videos/panorama_synth_a_180s.y4m`
+- `generated_videos/panorama_synth_b_180s.y4m`
+
+Optional custom settings:
+
+```bash
+python scripts/generate_panorama_y4m.py --width 512 --height 256 --fps 8 --seconds 180
+```
